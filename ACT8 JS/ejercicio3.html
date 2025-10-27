@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ejercicio 3 – Mostrar/Ocultar imagen</title>
+    <style>
+        body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f7fb}
+        .card{background:#fff;width:min(680px,92vw);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.08);padding:28px;text-align:center}
+        img{max-width:100%;height:auto;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+        button{margin-top:12px;padding:10px 14px;border:0;border-radius:10px;background:#111827;color:#fff;cursor:pointer}
+        a{display:inline-block;margin-top:14px}
+    </style>
+    <script>
+        function toggleImagen(){
+            const img = document.querySelector('#foto');
+            const btn = document.querySelector('#btnToggle');
+            const visible = img.style.display !== 'none';
+            if(visible){
+                img.style.display = 'none';
+                btn.innerText = 'Mostrar imagen';
+            }else{
+                img.style.display = 'inline-block';
+                btn.innerText = 'Ocultar imagen';
+            }
+        }
+    </script>
+</head>
+<body>
+<div class="card">
+    <!-- Cambia la ruta a una imagen tuya si quieres -->
+    <img id="foto" src="images/bola.jpg" alt="Imagen de ejemplo">
+    <br>
+    <button id="btnToggle" type="button" onclick="toggleImagen()">Ocultar imagen</button>
+    <br><a href="index.html">← Volver al índice</a>
+</div>
+</body>
+</html>
